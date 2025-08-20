@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Wyner Júnior</title>
+    <style>
+        /* Reset e estilo base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        header {
+            position: fixed;
+            width: 100%;
+            background-color: #1e1e1e;
+            padding: 15px 20px;
+            border-bottom: 1px solid #333;
+            z-index: 1000;
+        }
+
+        header h1 {
+            display: inline-block;
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #00bfff;
+        }
+
+        nav {
+            display: inline-block;
+            float: right;
+        }
+
+        nav a {
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #00ffff;
+        }
+
+        section {
+            padding: 100px 20px 50px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: #00bfff;
+            margin-bottom: 25px;
+            font-size: 2rem;
+            border-bottom: 2px solid #00bfff;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .card {
+            background-color: #1f1f1f;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 191, 255, 0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 10px;
+            background-color: #1e1e1e;
+            border-top: 1px solid #333;
+        }
+
+        #topBtn {
+            display: none;
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #00bfff;
+            color: #121212;
+            border: none;
+            padding: 12px 16px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 18px;
+            transition: background-color 0.3s;
+        }
+
+        #topBtn:hover {
+            background-color: #009acd;
+        }
+
+        /* Responsividade */
+        @media(max-width: 768px) {
+            nav {
+                float: none;
+                text-align: center;
+                margin-top: 10px;
+            }
+
+            nav a {
+                margin: 0 10px;
+            }
+
+            section {
+                padding-top: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Wyner Júnior</h1>
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#formacao">Formação</a>
+    </nav>
+</header>
+
+<section id="sobre">
+    <h2>Sobre Mim</h2>
+    <p>Olá! Sou Wyner Júnior, desenvolvedor apaixonado por tecnologia e inovação. Tenho experiência em projetos web e busco sempre soluções criativas e eficientes. Estou sempre aprendendo novas tecnologias para melhorar minhas habilidades e entregar resultados de qualidade.</p>
+</section>
+
+<section id="experiencia">
+    <h2>Experiência</h2>
+    <div class="card">
+        <h3>Desenvolvedor Web - Empresa X</h3>
+        <p>Desenvolvimento de sites e aplicações web, utilizando HTML, CSS, JavaScript. Foco em performance, UX e responsividade.</p>
+    </div>
+    <div class="card">
+        <h3>Estagiário em TI - Empresa Y</h3>
+        <p>Suporte técnico, manutenção de sistemas e participação em projetos internos de automação.</p>
+    </div>
+</section>
+
+<section id="projetos">
+    <h2>Projetos</h2>
+    <div class="card">
+        <h3>Projeto 1</h3>
+        <p>Site de portfólio pessoal com design moderno e dark theme, responsivo para todos os dispositivos.</p>
+    </div>
+    <div class="card">
+        <h3>Projeto 2</h3>
+        <p>Aplicativo web de tarefas com funcionalidades interativas usando JavaScript puro.</p>
+    </div>
+</section>
+
+<section id="formacao">
+    <h2>Formação</h2>
+    <div class="card">
+        <h3>Curso / Universidade</h3>
+        <p>Informações sobre sua formação acadêmica, cursos ou especializações.</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Wyner Júnior - Todos os direitos reservados</p>
+</footer>
+
+<button id="topBtn" onclick="topFunction()">↑</button>
+
+<script>
+    // Mostrar botão de voltar ao topo
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+            document.getElementById("topBtn").style.display = "block";
+        } else {
+            document.getElementById("topBtn").style.display = "none";
+        }
+    }
+
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+</script>
+
+</body>
+</html>
